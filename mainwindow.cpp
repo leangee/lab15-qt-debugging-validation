@@ -10,6 +10,7 @@
 #include <QRegularExpressionValidator>
 #include <QIntValidator>
 #include <QDoubleValidator>
+#include <QLocale>
 #include <QMessageBox>
 #include <QDebug>
 #include <QFileInfo>
