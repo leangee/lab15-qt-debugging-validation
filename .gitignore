@@ -1,0 +1,14 @@
+*.pro.user*
+.qmake.stash
+Makefile
+build/
+debug/
+release/
+*.o
+*.obj
+moc_*.cpp
+*.moc
+application.log
+*.log
+.DS_Store
+Thumbs.db
