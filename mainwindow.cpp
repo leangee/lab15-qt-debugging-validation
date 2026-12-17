@@ -1,5 +1,6 @@
 #include "mainwindow.h"
 #include <QLineEdit>
+#include <QHBoxLayout>
 #include <QIntValidator>
 #include <QDoubleValidator>
 #include <QLocale>
