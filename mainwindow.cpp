@@ -8,6 +8,7 @@
 #include <QFormLayout>
 #include <QVBoxLayout>
 #include <QRegularExpressionValidator>
+#include <QRegularExpression>
 #include <QIntValidator>
 #include <QDoubleValidator>
 #include <QLocale>
